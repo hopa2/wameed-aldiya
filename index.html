@@ -2,8 +2,21 @@
 <html lang="ar" dir="rtl">
 <head>
 
+  <!-- Open Graph & Twitter Cards for Rich Social / WhatsApp Previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:url" content="https://hopa2.github.io/wameed-aldiya/">
+  <meta property="og:title" content="مؤسسة وميض الضياء لمواد البناء | الحشيبرية - صبيا">
+  <meta property="og:description" content="مؤسسة وميض الضياء لمواد البناء، السباكة، الكهرباء، والدهانات. نوفر أجود المواد الأصلية بأسعار منافسة في قرية الحشيبرية ومحافظة صبياء وجازان.">
+  <meta property="og:image" content="https://hopa2.github.io/wameed-aldiya/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="مؤسسة وميض الضياء لمواد البناء | الحشيبرية - صبيا">
+  <meta name="twitter:description" content="مؤسسة وميض الضياء لمواد البناء، السباكة، الكهرباء، والدهانات في صبياء وجازان.">
+  <meta name="twitter:image" content="https://hopa2.github.io/wameed-aldiya/logo.png">
+
+
   <!-- Schema.org HardwareStore Structured Data -->
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"HardwareStore","name":"مؤسسة وميض الضياء لمواد البناء","url":"https://hopa2.github.io/wameed-aldiya/","telephone":"+966556448410","hasMap":"https://maps.app.goo.gl/twARKvkxTz6S63MK8","image":"https://hopa2.github.io/wameed-aldiya/logo.png","priceRange":"$","address":{"@type":"PostalAddress","streetAddress":"طريق الملك فهد بن عبدالعزيز، الحشيبرية","addressLocality":"صبيا","addressRegion":"جازان","postalCode":"85293","addressCountry":"SA"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"07:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"16:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"16:00","closes":"23:00"}],"sameAs":["https://maps.app.goo.gl/twARKvkxTz6S63MK8","https://www.instagram.com/wamidaldiya"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"HardwareStore","name":"مؤسسة وميض الضياء لمواد البناء","url":"https://hopa2.github.io/wameed-aldiya/","telephone":"+966556448410","hasMap":"https://maps.app.goo.gl/twARKvkxTz6S63MK8","image":"https://hopa2.github.io/wameed-aldiya/logo.png","priceRange":"$","address":{"@type":"PostalAddress","streetAddress":"طريق الملك فهد بن عبدالعزيز، مقابل محطة الحشيبرية، بين مطعم ركن التلال وشاي كالما","addressLocality":"صبيا","addressRegion":"جازان","postalCode":"85293","addressCountry":"SA"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"07:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"16:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"16:00","closes":"23:00"}],"sameAs":["https://maps.app.goo.gl/twARKvkxTz6S63MK8","https://www.instagram.com/wamidaldiya"]}</script>
 
   <!-- Google Ads: وسم التحويل (gtag) والتقاط معرّفات النقرات GCLID -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17787575098"></script>
@@ -1161,6 +1174,27 @@
         scroll-behavior: auto !important;
       }
     }
+  
+    /* تكييف الترويسة على شاشات الجوال الضيقة (390px فما فوق) */
+    @media (max-width: 480px) {
+      .header-content {
+        padding: 8px 0;
+        gap: 8px;
+      }
+      .brand-logo-img {
+        height: 42px;
+      }
+      .brand-text h1 {
+        font-size: 1.05rem;
+      }
+      .brand-text p {
+        font-size: 0.72rem;
+      }
+      .header-actions .btn-wa {
+        display: none !important; /* إخفاء زر الواتساب بالترويسة لأن الشريط السفلي يوفر الوصول المباشر */
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -1176,7 +1210,7 @@
         </span>
       </div>
       <div class="top-bar-links">
-        <a href="tel:+966550680623" class="top-bar-link">📞 0550680623</a>
+        <a href="tel:+966556448410" class="top-bar-link">📞 0556448410</a>
         <a href="https://wa.me/966556448410" class="top-bar-link" target="_blank" rel="noopener">💬 0556448410</a>
       </div>
     </div>
@@ -1256,7 +1290,7 @@
                class="btn btn-wa btn-lg" target="_blank" rel="noopener">
               <span>💬 اطلب تسعيرة عبر الواتساب</span>
             </a>
-            <a href="tel:+966550680623" class="btn btn-call btn-lg">
+            <a href="tel:+966556448410" class="btn btn-call btn-lg">
               <span>📞 اتصل الآن مباشرة</span>
             </a>
             <a href="https://maps.app.goo.gl/twARKvkxTz6S63MK8" class="btn btn-outline btn-lg" target="_blank" rel="noopener">
@@ -1577,7 +1611,7 @@
             </div>
 
             <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:16px;">
-              <a href="tel:+966550680623" class="btn btn-call" style="flex:1;">
+              <a href="tel:+966556448410" class="btn btn-call" style="flex:1;">
                 <span>📞 اتصال بالفرع</span>
               </a>
               <a href="https://wa.me/966556448410" class="btn btn-wa" style="flex:1;" target="_blank" rel="noopener">
@@ -1663,8 +1697,8 @@
         <div class="footer-col">
           <h5>معلومات الاتصال</h5>
           <ul class="footer-links">
-            <li>📞 هاتف الفرع: <a href="tel:+966550680623">0550680623</a></li>
-            <li>💬 واتساب: <a href="https://wa.me/966556448410" target="_blank" rel="noopener">0556448410</a></li>
+            <li>📞 مبيعات الفرع (اتصال وواتساب): <a href="tel:+966556448410">0556448410</a></li>
+            <li>👔 الإدارة (الشكاوى والموردين): <br>اتصال: <a href="tel:+966550680623">0550680623</a> | واتساب: <a href="https://wa.me/966550680623" target="_blank" rel="noopener">0550680623</a></li>
             <li>📍 الموقع: قرية الحشيبرية - صبياء</li>
             <li>🗺️ <a href="https://maps.app.goo.gl/twARKvkxTz6S63MK8" target="_blank" rel="noopener">فتح الموقع على خرائط Google</a></li>
             <li>📄 <a href="privacy.html">سياسة الخصوصية</a></li>
@@ -1685,7 +1719,7 @@
       <span class="icon">💬</span>
       <span>واتساب</span>
     </a>
-    <a href="tel:+966550680623" class="mobile-btn mobile-btn-call">
+    <a href="tel:+966556448410" class="mobile-btn mobile-btn-call">
       <span class="icon">📞</span>
       <span>اتصال هاتف</span>
     </a>
